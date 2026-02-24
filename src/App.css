@@ -1,0 +1,116 @@
+/* General body styling */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f7f9fb;
+  margin: 0;
+  padding: 0;
+}
+
+/* Container */
+.container {
+  padding: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+/* Heading */
+h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 30px;
+}
+
+/* A–Z Button Group */
+.az-buttons {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.az-buttons button {
+  margin: 4px;
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  background-color: #f0f0f0;
+  color: #333;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.az-buttons button:hover {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.az-buttons .active {
+  background-color: #4CAF50;
+  color: white;
+}
+
+/* Term button */
+.term-button {
+  padding: 10px 20px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-bottom: 10px;
+  width: 100%;
+  text-align: left;
+}
+
+.term-button:hover {
+  background-color: #45a049;
+}
+
+/* Description List */
+.term-description {
+  margin-top: 10px;
+  padding-left: 20px;
+}
+
+.term-description li {
+  margin-bottom: 5px;
+}
+/* Login form */
+.login-container {
+  max-width: 300px;
+  margin: 100px auto;
+  padding: 20px;
+  background-color: #ffffff;
+  box-shadow: 0px 0px 10px rgba(247, 240, 240, 0.925);
+  border-radius: 8px;
+}
+
+.login-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.login-container input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+.login-container button {
+  width: 100%;
+  padding: 10px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.login-container button:hover {
+  background-color: #45a049;
+}
+
+
